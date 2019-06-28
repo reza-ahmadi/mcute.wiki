@@ -23,7 +23,7 @@ https://drive.google.com/file/d/1DIjLxFqPLQUuLrRtR_QecJUOLlhGSAqt/view?usp=shari
 3. Build the source code and run mCUTE.
 
 ## Generating models using mCUTE:
-mCUTE transformation module allows generating sample models. We used this feature to evaluate mCUTE scalability. Here is the command to generate models and transform them:
+mCUTE transformation module (which can be executed from a terminal) allows generating sample models. We used this feature to evaluate mCUTE scalability. Here is the command to generate models and transform them:
 
 `mcuteTransform -i inputModel -o outputModel -c capsuleName -g tNumber`
 
