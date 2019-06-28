@@ -34,7 +34,7 @@ If you have any questions do not hesitate to contact me:
 
 ![email2.png](https://bitbucket.org/repo/ngK5gx7/images/4015831127-email2.png)
 
-DOI:
+DOI of the source code repository:
 <a href="https://zenodo.org/badge/latestdoi/191272424"><img src="https://zenodo.org/badge/191272424.svg" alt="DOI"></a>
 
 Have fun!
