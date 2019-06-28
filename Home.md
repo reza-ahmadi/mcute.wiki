@@ -22,6 +22,11 @@ https://drive.google.com/file/d/1DIjLxFqPLQUuLrRtR_QecJUOLlhGSAqt/view?usp=shari
 2. Download our source code from the repository.
 3. Build the source code and run mCUTE.
 
+## Generating models using mCUTE:
+mCUTE transformation module allows generating sample models. We used this feature to evaluate mCUTE scalability. Here is the command to generate models and transform them:
+mcuteTransform -i inputModel -o outputModel -c capsuleName -g tNumber
+The command above takes the input model _inputModel_, searches for the capsule _capsuleName_ in that model and generates _tNumber_ transitions with random action code on them in the capsule.
+
 
 ## Some video tutorials on how to use mCUTE (mCUTE runs in command prompt and now in Eclipse):
 
